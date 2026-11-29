@@ -11,7 +11,6 @@ local _=game.HttpGet
 Credits:
 - Mursufan1234: Basically everything including the UI!
 
-The invite prompt is kinda vibe-coded but I still designed the UI myself and the actual main script is NOT vibe-coded like AT ALL this is the only use of AI in the script
 This script was obfuscated with Luraph so that Forsaken does not detect or patch any features. There are zero executions logs
 
 ]]
