@@ -1,3 +1,4 @@
+-- Date: 31/12/2025
 function GetService(n)
     return game:GetService(n)
 end
@@ -5831,11 +5832,11 @@ xpcall(function()
     do
         local AboutTab = CreateTab('About', 'info')
         AboutTab:CreateSection('Contact')
-        AboutTab:CreateLabel("Discord server: https://discord.gg/VzHp67sw9a")
+        AboutTab:CreateLabel("Discord server: https://discord.gg/catsaken")
         AboutTab:CreateButton({
             Name = 'Copy invite',
             Callback = function()
-                setclipboard('https://discord.gg/VzHp67sw9a')
+                setclipboard('https://discord.gg/catsaken')
             end
         })
         AboutTab:CreateSection('Script Help')
