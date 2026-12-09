@@ -5831,14 +5831,6 @@ xpcall(function()
 
     do
         local AboutTab = CreateTab('About', 'info')
-        AboutTab:CreateSection('Contact')
-        AboutTab:CreateLabel("Discord server: https://discord.gg/catsaken")
-        AboutTab:CreateButton({
-            Name = 'Copy invite',
-            Callback = function()
-                setclipboard('https://discord.gg/catsaken')
-            end
-        })
         AboutTab:CreateSection('Script Help')
         AboutTab:CreateLabel("The keybind to the GUI is F4" .. (ShouldUseOldUI and "." or ", or press the button in the top bar. Hold/Hover over features to show help"))
         AboutTab:CreateLabel("As a reminder, there aren't any execution logs or linkable information.")
