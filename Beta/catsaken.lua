@@ -514,9 +514,11 @@ end
 if (not isfile('Catsaken/catsaken_bg.png')) then
     writefile("Catsaken/catsaken_bg.png", safehttpget("https://github.com/aibabylaugh/catsaken/raw/main/catsaken2.png"))
 end
-if (not isfile('Catsaken/catsaken_transparent.png')) then
-    writefile("Catsaken/catsaken_transparent.png", safehttpget("https://github.com/aibabylaugh/catsaken/raw/main/catsaken1.png"))
-end
+    --1463865573845897269.png
+--if (not isfile('Catsaken/catsaken_transparent.png')) then
+    writefile("Catsaken/catsaken_transparent.png", safehttpget("https://github.com/aibabylaugh/catsaken/raw/main/1463865573845897269.png"))
+--end
+
 if (not isfile('Catsaken/catsaken_mesh.png')) then
     writefile("Catsaken/catsaken_mesh.png", safehttpget("https://github.com/aibabylaugh/catsaken/raw/main/catsaken3.webp"))
 end
@@ -5734,8 +5736,8 @@ end)
 
 xpcall(function()
     local Catsaken = Rayfield:CreateWindow({
-        Name = "saken cats 😭",
-        Version = 'v68',
+        Name = "saken cats 😭 (bro wtf is this gui)",
+        Version = 'v69',
         TabWidth = _G.TAB_WIDTH,
         Icon = getcustomasset('Catsaken/catsaken_transparent.png'),
         LoadingTitle = 'Catsaken Remastered',
