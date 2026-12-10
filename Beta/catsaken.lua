@@ -29,6 +29,12 @@ femboy.Visible = true
 femboy.Parent = ok
 femboy.Text = 'Catsaken is loading. Be patient as this can freeze your screen for up to 10 seconds.'
 
+do
+    local e = identifyexecutor():lower()
+    _G.SmoothScrollSupported = not (e:find('volt') or e:find('madium')) and not _G.DisableSmoothScroll
+    print('smooth scrolling:', _G.SmoothScrollSupported)
+end
+
 if not workspace:GetAttribute('ClientLoaded') then
     warn('Catsaken is waiting for Forsaken to load')
     GetService("StarterGui"):SetCore("SendNotification", {
@@ -1950,7 +1956,7 @@ local mainuimodule = not ShouldUseOldUI and (function()
         NavigationBar.BottomImage = "rbxasset://textures/ui/Scroll/scroll-middle.png"
         NavigationBar.ClipsDescendants = true
         addShadow(NavigationBar)
-        SmoothScroll.Enable(NavigationBar, 2, 0.9)
+        if _G.SmoothScrollSupported then SmoothScroll.Enable(NavigationBar, 2, 0.9) end
 
         UIListLayout.Parent = NavigationBar
         UIListLayout.SortOrder = Enum.SortOrder.LayoutOrder
@@ -2249,7 +2255,7 @@ local mainuimodule = not ShouldUseOldUI and (function()
                 if IsMobile then
                     --sf.ScrollingEnabled = false
                 end
-                SmoothScroll.Enable(sf, 4, 0.9)
+                if _G.SmoothScrollSupported then SmoothScroll.Enable(sf, 4, 0.9) end
             end
 
             LeftScrolling.Position = UDim2.new(0, 0, 0, 28)
