@@ -5734,12 +5734,12 @@ end)
 
 xpcall(function()
     local Catsaken = Rayfield:CreateWindow({
-        Name = defaulttitle,
-        Version = 'V4.1',
+        Name = "saken cats 😭",
+        Version = 'v68',
         TabWidth = _G.TAB_WIDTH,
         Icon = getcustomasset('Catsaken/catsaken_transparent.png'),
         LoadingTitle = 'Catsaken Remastered',
-        LoadingSubtitle = 'V4.1',
+        LoadingSubtitle = 'v69',
         ShowText = 'catsaken',
         Theme = 'AmberGlow',
         ToggleUIKeybind = 'F4',
