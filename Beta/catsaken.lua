@@ -1,4 +1,5 @@
 -- Date: 31/12/2025
+-- 99% of people are here just to skid this, but if you are that 1%, enjoy reading this code and/or learning from it
 function GetService(n)
     return game:GetService(n)
 end
@@ -113,7 +114,7 @@ function fixcolorpickers(f)
     return f
 end
 
-_G.LUNAR_BACKGROUND = "https://github.com/aibabylaugh/catsaken/raw/main/patterns.jpg"
+_G.LUNAR_BACKGROUND = "https://github.com/aibabylaugh/catsaken/raw/main/ThisCat.jpg"
 _G.LUNAR_TITLE = nil
 _G.SINGLE_COLUMNS = false
 _G.TAB_WIDTH = nil
@@ -121,7 +122,7 @@ _G.UNLOCK_TP_ALL = true
 _G.UNLOCK_AC_DISABLER = false
 _G.UNLOCK_AZURE_FEATUREZ = true
 _G.ESP_HPBAR_MIN_MAGNITUDE = 100
-local defaulttitle = 'Catsaken' .. (ShouldUseOldUI and '[V4.1]' or '')
+local defaulttitle = 'Catsaken' .. (ShouldUseOldUI and '[V4.1]' or ' (but something is different)')
 
 local ShouldUseOldUI = isfile("BOOL_CATSAKEN_OLDUI")
 if Env.catsakenexecuted then
@@ -511,13 +512,14 @@ if (not isfolder('Catsaken')) then
     warn("creating catsaken folder")
     makefolder('Catsaken')
 end
+
 if (not isfile('Catsaken/catsaken_bg.png')) then
     writefile("Catsaken/catsaken_bg.png", safehttpget("https://github.com/aibabylaugh/catsaken/raw/main/catsaken2.png"))
 end
-    --1463865573845897269.png
---if (not isfile('Catsaken/catsaken_transparent.png')) then
-    writefile("Catsaken/catsaken_transparent.png", safehttpget("https://github.com/aibabylaugh/catsaken/raw/main/1463865573845897269.png"))
---end
+
+if (not isfile('Catsaken/catsaken_menuimg.png')) then
+    writefile("Catsaken/catsaken_menuimg.png", safehttpget("https://github.com/aibabylaugh/catsaken/raw/main/1463865573845897269.png"))
+end
 
 if (not isfile('Catsaken/catsaken_mesh.png')) then
     writefile("Catsaken/catsaken_mesh.png", safehttpget("https://github.com/aibabylaugh/catsaken/raw/main/catsaken3.webp"))
@@ -5736,10 +5738,10 @@ end)
 
 xpcall(function()
     local Catsaken = Rayfield:CreateWindow({
-        Name = "Catsaken (but something is different)",
+        Name = defaulttitle,
         Version = 'v69',
         TabWidth = _G.TAB_WIDTH,
-        Icon = getcustomasset('Catsaken/catsaken_transparent.png'),
+        Icon = getcustomasset('Catsaken/catsaken_menuimg.png'),
         LoadingTitle = 'Catsaken Remastered',
         LoadingSubtitle = 'v69',
         ShowText = 'catsaken',
