@@ -5840,6 +5840,16 @@ xpcall(function()
         AboutTab:CreateLabel("As a reminder, there aren't any execution logs or linkable information.")
         local workingexecs, exec_name = {'Potassium', 'Delta', 'Arceus X'}, identifyexecutor()
         AboutTab:CreateParagraph({Title = 'Executor', Content = string.format('You are using %s (%s)', exec_name, table.find(workingexecs, exec_name) and 'Supported' or 'Untested')})
+        AboutTab:CreateSection('Notice')
+        AboutTab:CreateLabel("There is NO discord server and there never will be one.")
+        AboutTab:CreateLabel("Catsaken is NOT discontinued (and wont ever be)")
+        AboutTab:CreateLabel("If you need to report a bug or suggest something, use the github page")
+        AboutTab:CreateButton({
+            Name = 'https://github.com/aibabylaugh/catsaken (Copy)',
+            Callback = function()
+                setclipboard("https://github.com/aibabylaugh/catsaken")
+            end
+        })
     end
 
     local NULL = function() end
