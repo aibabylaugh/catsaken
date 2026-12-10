@@ -5736,7 +5736,7 @@ end)
 
 xpcall(function()
     local Catsaken = Rayfield:CreateWindow({
-        Name = "saken cats 😭 (bro wtf is this gui)",
+        Name = "Catsaken (but something is different)",
         Version = 'v69',
         TabWidth = _G.TAB_WIDTH,
         Icon = getcustomasset('Catsaken/catsaken_transparent.png'),
