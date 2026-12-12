@@ -1,5 +1,6 @@
 -- Date: 31/12/2025
 -- 99% of people are here just to skid this, but if you are that 1%, enjoy reading this code and/or learning from it
+-- if you're a forsaken dev FUCK OFF
 function GetService(n)
     return game:GetService(n)
 end
@@ -5841,6 +5842,10 @@ xpcall(function()
 
     do
         local AboutTab = CreateTab('About', 'info')
+        AboutTab:CreateSection('Changelog')
+        AboutTab:CreateParagraph({Title = 'Changelog', Content = [[Fixed error when loading
+unfortunately some features patched due to getting leaked :(
+break match, bring items, delete items, bypass item limit, and maybe more i didnt find (report on github if you see)]]})
         AboutTab:CreateSection('Script Help')
         AboutTab:CreateLabel("The keybind to the GUI is F4" .. (ShouldUseOldUI and "." or ", or press the button in the top bar. Hold/Hover over features to show help"))
         AboutTab:CreateLabel("As a reminder, there aren't any execution logs or linkable information.")
