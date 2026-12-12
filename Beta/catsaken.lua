@@ -11982,19 +11982,28 @@ xpcall(function()
     TrackAttributes(LocalPlayer.Character)
     LocalPlayer.CharacterAdded:Connect(TrackAttributes)
 
-    local IsCharWithinRadius = GET_UPVAL(DusekkarBehavior.Created, 3)
     do
-        local Old
-        Old = hookfunction(IsCharWithinRadius, newcclosure(function(...)
-            if (not Catsaken.Flags.ProtectionBreak.CurrentValue) then return Old(...) end
-            setthreadidentity(2)
-            if not TemporaryUI:FindFirstChild('MouseRadius') then
-                return Old(...)
+        local F = filtergc('function', {
+            Name = 'selectProtectionTarget'
+        }, true)
+        if F and #debug.getupvalues(F) >= 3 then
+            print('selectProtectionTarget', F)
+            local IsCharWithinRadius = GET_UPVAL(F, 3)
+            if typeof(IsCharWithinRadius) == 'function' then
+                print('IsCharWithinRadius', IsCharWithinRadius)
+                local Old
+                Old = hookfunction(IsCharWithinRadius, newcclosure(function(...)
+                    if (not Catsaken.Flags.ProtectionBreak.CurrentValue) then return Old(...) end
+                    setthreadidentity(2)
+                    if not TemporaryUI:FindFirstChild('MouseRadius') then
+                        return Old(...)
+                    end
+                    local _, range = Old(...)
+                    if not range then return end
+                    return true, range
+                end))
             end
-            local _, range = Old(...)
-            if not range then return end
-            return true, range
-        end))
+        end
     end
 
     -- Auto block
