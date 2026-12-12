@@ -124,7 +124,7 @@ _G.LUNAR_BACKGROUND = "https://github.com/aibabylaugh/catsaken/raw/main/ThisCat.
 _G.LUNAR_TITLE = nil
 _G.SINGLE_COLUMNS = false
 _G.TAB_WIDTH = nil
-_G.UNLOCK_TP_ALL = true
+_G.UNLOCK_TP_ALL = false
 _G.UNLOCK_AC_DISABLER = false
 _G.UNLOCK_AZURE_FEATUREZ = true
 _G.ESP_HPBAR_MIN_MAGNITUDE = 100
@@ -15014,7 +15014,7 @@ xpcall(function()
         Callback = GrabCola
     })
 
-    MapTab:CreateButton({
+    --[[MapTab:CreateButton({
         Name = 'Bring items',
         Callback = BringItems,
         ToolTip = 'It takes ahold of it, then teleports it. You can use this as killer. Works on all items that are on the map (not in inventory).'
@@ -15024,7 +15024,7 @@ xpcall(function()
         Name = 'Delete items',
         Callback = DeleteItems,
         ToolTip = 'It takes ahold of it, then deletes it. You can use this as killer. Works on all items that are on the map (not in inventory).'
-    })
+    })]]
 
     MapTab:CreateToggle({
         Name = 'Auto pickup all items',
