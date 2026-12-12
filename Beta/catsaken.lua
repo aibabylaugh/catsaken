@@ -1,6 +1,6 @@
 -- Date: 31/12/2025
 -- 99% of people are here just to skid this, but if you are that 1%, enjoy reading this code and/or learning from it
--- if you're a forsaken dev FUCK OFF
+-- if youre a Forsaken dev FUCK OFF!! talking to you voxov
 function GetService(n)
     return game:GetService(n)
 end
@@ -5844,6 +5844,7 @@ xpcall(function()
         local AboutTab = CreateTab('About', 'info')
         AboutTab:CreateSection('Changelog')
         AboutTab:CreateParagraph({Title = 'Changelog', Content = [[Fixed error when loading
+Fixed toggle sprint for the 10th time
 unfortunately some features patched due to getting leaked :(
 break match, bring items, delete items, bypass item limit, and maybe more i didnt find (report on github if you see)]]})
         AboutTab:CreateSection('Script Help')
@@ -10306,7 +10307,7 @@ break match, bring items, delete items, bypass item limit, and maybe more i didn
         TextMode = true
     })
 
-    HitboxTab:CreateLabel('Dynamic: Automatically guarantees your hitbox to land on targetted player\nStatic: Increases your hitbox distance X amount infront of you\nHIGHER RANGE = MORE GAPS AND MORE OBVIOUS')
+    HitboxTab:CreateLabel('!! This feature got heavily screwed up by recent update !!\nAutomatically guarantees your hitbox to land on targetted player\nStatic: Increases your hitbox distance X amount infront of you\nHIGHER RANGE = MORE GAPS AND MORE OBVIOUS')
     HitboxTab:CreateSection('Hitbox Visualiser (PERFORMANCE INTENSIVE)')
     HitboxTab:CreateToggle({
         Name = 'Enable visualiser modifications',
@@ -13782,7 +13783,7 @@ break match, bring items, delete items, bypass item limit, and maybe more i didn
         local OldGetDevice; OldGetDevice = hookfunction(DeviceModule.GetPlayerDevice, newcclosure(function(self)
             if Catsaken.Flags.ToggleSprintPC.CurrentValue then
                 local trace = debug.traceback()
-                if trace:find('Sprinting:221') then
+                if trace:find('Sprinting:251') then
                     return SprintModule.IsSprinting and 'Mobile' or OldGetDevice(self)
                 end
             end
