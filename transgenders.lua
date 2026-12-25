@@ -1248,6 +1248,20 @@ return {
         },
     },
     Descriptions = {
+        ['Home'] = {
+            ['en-us'] = 'just stuff',
+            ['es-es'] = 'solo cosas',
+            ['fr-fr'] = 'juste des trucs',
+            ['de-de'] = 'einfach Zeug',
+            ['it-it'] = 'solo roba',
+            ['pt-br'] = 'só umas coisas',
+            ['ja-jp'] = 'いろいろ',
+            ['ko-kr'] = '그냥 이것저것',
+            ['zh-cn'] = '就是些东西',
+            ['zh-tw'] = '就是些東西',
+            ['ru-ru'] = 'просто всякое',
+        },
+        
         ['Minigames'] = {
             ['en-us'] = 'automate generators and qte',
             ['es-es'] = 'automatiza generadores y qte',
