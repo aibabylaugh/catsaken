@@ -481,5 +481,57 @@ return {
             ['zh-cn'] = '客户端音乐更换',
             ['zh-tw'] = '客戶端音樂更換',
         }
-    }
+    },
+    
+    DiscordWarning = {
+        ['en-us'] = 'There is no discord server for Catsaken, any that exist are Unofficial',
+        ['es-es'] = 'No existe ningún servidor de Discord de Catsaken; cualquiera que exista no es oficial',
+        ['fr-fr'] = 'Il n’y a pas de serveur Discord pour Catsaken, tous ceux qui existent sont non officiels',
+        ['de-de'] = 'Es gibt keinen Discord-Server für Catsaken, alle vorhandenen sind inoffiziell',
+        ['it-it'] = 'Non esiste un server Discord di Catsaken, quelli esistenti non sono ufficiali',
+        ['pt-br'] = 'Não há servidor do Discord do Catsaken, qualquer um que exista não é oficial',
+        ['ja-jp'] = 'CatsakenのDiscordサーバーはありません。存在するものはすべて非公式です',
+        ['ko-kr'] = 'Catsaken 디스코드 서버는 없으며, 존재하는 서버는 모두 비공식입니다',
+        ['zh-cn'] = 'Catsaken没有Discord服务器，现有的任何服务器均为非官方',
+        ['zh-tw'] = 'Catsaken沒有Discord伺服器，現有的任何伺服器皆為非官方',
+    },
+
+    Help1 = {
+        ['en-us'] = 'The keybind to the GUI is F4, or press the button if on mobile. Hold/Hover over features to show help',
+        ['es-es'] = 'La tecla de la GUI es F4, o pulsa el botón si estás en móvil. Mantén pulsada una función o pasa el cursor por encima para ver la ayuda',
+        ['fr-fr'] = 'La touche de l’interface est F4, ou appuyez sur le bouton sur mobile. Maintenez ou survolez une fonction pour afficher l’aide',
+        ['de-de'] = 'Die Taste für die GUI ist F4, auf Mobilgeräten den Button drücken. Funktionen gedrückt halten oder mit der Maus darüberfahren, um Hilfe anzuzeigen',
+        ['it-it'] = 'Il tasto della GUI è F4, oppure premi il pulsante su mobile. Tieni premuto o passa il cursore sulle funzioni per mostrare l’aiuto',
+        ['pt-br'] = 'A tecla da GUI é F4, ou toque no botão se estiver no celular. Segure ou passe o mouse sobre as funções para ver a ajuda',
+        ['ja-jp'] = 'GUIのキーはF4です。モバイルではボタンを押してください。機能を長押しするかカーソルを合わせるとヘルプが表示されます',
+        ['ko-kr'] = 'GUI 단축키는 F4이며, 모바일에서는 버튼을 누르세요. 기능을 길게 누르거나 마우스를 올리면 도움말이 표시됩니다',
+        ['zh-cn'] = 'GUI快捷键是F4，手机端请点击按钮。长按或悬停在功能上可显示帮助',
+        ['zh-tw'] = 'GUI快捷鍵是F4，手機版請點擊按鈕。長按或將游標停在功能上可顯示說明',
+    },
+
+    Privacy = {
+        ['en-us'] = 'As a reminder, there aren’t any execution logs or linkable information.',
+        ['es-es'] = 'Como recordatorio, no hay registros de ejecución ni información que permita identificarte.',
+        ['fr-fr'] = 'Pour rappel, il n’y a aucun journal d’exécution ni aucune information permettant de vous identifier.',
+        ['de-de'] = 'Zur Erinnerung: Es gibt keine Ausführungsprotokolle und keine zuordenbaren Informationen.',
+        ['it-it'] = 'Ti ricordiamo che non ci sono log di esecuzione né informazioni riconducibili a te.',
+        ['pt-br'] = 'Lembrando que não há logs de execução nem informações que possam ser vinculadas a você.',
+        ['ja-jp'] = '念のためお知らせしますが、実行ログや個人に紐づく情報は一切ありません。',
+        ['ko-kr'] = '다시 한번 알려드리면, 실행 로그나 식별 가능한 정보는 전혀 없습니다.',
+        ['zh-cn'] = '提醒一下：没有任何执行日志或可关联到你的信息。',
+        ['zh-tw'] = '提醒一下：沒有任何執行記錄或可關聯到你的資訊。',
+    },
+
+    Autoload = {
+        ['en-us'] = '<b>How to auto-save?</b>\nCreate a config and set it as auto-load.',
+        ['es-es'] = '<b>¿Cómo guardar automáticamente?</b>\nCrea una configuración y márcala como de carga automática.',
+        ['fr-fr'] = '<b>Comment sauvegarder automatiquement ?</b>\nCréez une configuration et définissez-la en chargement automatique.',
+        ['de-de'] = '<b>Wie speichert man automatisch?</b>\nErstelle eine Konfiguration und lege sie als Auto-Load fest.',
+        ['it-it'] = '<b>Come salvare automaticamente?</b>\nCrea una configurazione e impostala come caricamento automatico.',
+        ['pt-br'] = '<b>Como salvar automaticamente?</b>\nCrie uma configuração e defina-a como carregamento automático.',
+        ['ja-jp'] = '<b>自動保存するには？</b>\n設定を作成し、自動読み込みに指定してください。',
+        ['ko-kr'] = '<b>자동 저장 방법</b>\n설정을 만들고 자동 불러오기로 지정하세요.',
+        ['zh-cn'] = '<b>如何自动保存？</b>\n创建一个配置并将其设为自动加载。',
+        ['zh-tw'] = '<b>如何自動儲存？</b>\n建立一個設定檔並將其設為自動載入。',
+    },
 }
