@@ -1232,6 +1232,20 @@ return {
             ['zh-tw'] = '大廳音樂',
             ['ru-ru'] = 'Музыка лобби',
         },
+
+        ['Settings'] = {
+            ['en-us'] = 'Settings',
+            ['es-es'] = 'Ajustes',
+            ['fr-fr'] = 'Paramètres',
+            ['de-de'] = 'Einstellungen',
+            ['it-it'] = 'Impostazioni',
+            ['pt-br'] = 'Configurações',
+            ['ja-jp'] = '設定',
+            ['ko-kr'] = '설정',
+            ['zh-cn'] = '设置',
+            ['zh-tw'] = '設定',
+            ['ru-ru'] = 'Настройки',
+        },
     },
     Descriptions = {
         ['Minigames'] = {
