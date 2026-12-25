@@ -1542,4 +1542,18 @@ return {
         ['zh-tw'] = '<b>如何自動儲存？</b>\n建立一個設定檔並將其設為自動載入。',
         ['ru-ru'] = '<b>Как включить автосохранение?</b>\nСоздайте конфиг и назначьте его для автозагрузки.',
     },
+
+    TranslateInfo = {
+        ['en-us'] = 'All translations are statically generated with LLM. If translations are incorrect for your language, report it.',
+        ['es-es'] = 'Todas las traducciones se han generado de forma estática con un LLM. Si hay errores en tu idioma, repórtalo.',
+        ['fr-fr'] = 'Toutes les traductions sont générées de manière statique par un LLM. Si elles sont incorrectes dans votre langue, signalez-le.',
+        ['de-de'] = 'Alle Übersetzungen wurden statisch mit einem LLM erzeugt. Falls Übersetzungen in deiner Sprache falsch sind, melde es.',
+        ['it-it'] = 'Tutte le traduzioni sono generate staticamente con un LLM. Se sono errate nella tua lingua, segnalalo.',
+        ['pt-br'] = 'Todas as traduções são geradas estaticamente com um LLM. Se houver erros no seu idioma, reporte.',
+        ['ja-jp'] = 'すべての翻訳はLLMで静的に生成されています。お使いの言語で翻訳に誤りがあれば、報告してください。',
+        ['ko-kr'] = '모든 번역은 LLM으로 정적 생성되었습니다. 사용하는 언어의 번역이 잘못되었다면 제보해 주세요.',
+        ['zh-cn'] = '所有翻译均由LLM静态生成。如果你的语言翻译有误，请反馈。',
+        ['zh-tw'] = '所有翻譯皆由LLM靜態生成。如果你的語言翻譯有誤，請回報。',
+        ['ru-ru'] = 'Все переводы статически сгенерированы с помощью LLM. Если перевод на ваш язык неверен, сообщите об этом.',
+    },
 }
