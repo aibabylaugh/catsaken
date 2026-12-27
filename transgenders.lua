@@ -1626,4 +1626,18 @@ return {
         ['zh-tw'] = '發生錯誤！請在GitHub上回報。\n（輸入 /console 或按 F9）',
         ['ru-ru'] = 'Произошла ошибка! Сообщите о ней на GitHub.\n(напишите /console или нажмите F9)',
     },
+
+    ScaryError2 = {
+        ['en-us'] = 'Error occured! Please report on github.',
+        ['es-es'] = '¡Se ha producido un error! Repórtalo en GitHub.',
+        ['fr-fr'] = 'Une erreur est survenue ! Veuillez la signaler sur GitHub.',
+        ['de-de'] = 'Ein Fehler ist aufgetreten! Bitte auf GitHub melden.',
+        ['it-it'] = 'Si è verificato un errore! Segnalalo su GitHub.',
+        ['pt-br'] = 'Ocorreu um erro! Reporte no GitHub.',
+        ['ja-jp'] = 'エラーが発生しました！GitHubで報告してください。',
+        ['ko-kr'] = '오류가 발생했습니다! GitHub에 제보해 주세요.',
+        ['zh-cn'] = '发生错误！请在GitHub上反馈。',
+        ['zh-tw'] = '發生錯誤！請在GitHub上回報。',
+        ['ru-ru'] = 'Произошла ошибка! Сообщите о ней на GitHub.',
+    },
 }
