@@ -1246,6 +1246,20 @@ return {
             ['zh-tw'] = '設定',
             ['ru-ru'] = 'Настройки',
         },
+
+        ['Timers'] = {
+            ['en-us'] = 'Timers',
+            ['es-es'] = 'Temporizadores',
+            ['fr-fr'] = 'Minuteurs',
+            ['de-de'] = 'Timer',
+            ['it-it'] = 'Timer',
+            ['pt-br'] = 'Cronômetros',
+            ['ja-jp'] = 'タイマー',
+            ['ko-kr'] = '타이머',
+            ['zh-cn'] = '计时器',
+            ['zh-tw'] = '計時器',
+            ['ru-ru'] = 'Таймеры',
+        },
     },
     Descriptions = {
         ['Home'] = {
