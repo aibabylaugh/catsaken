@@ -4,6 +4,7 @@ task.spawn(function()
     if not getgenv().__oldCachedScript then
       getgenv().__V4cachedScript = game:HttpGet('https://scriptblox.com/raw/WEEK-2-Forsaken-Catsaken-V3-Keyless-for-latest-patch-227311',false) 
     end
+    -- this ones unofficial, if it gets replaced fuck you
     getgenv().__V5cachedScript = game:HttpGet('https://scriptblox.com/raw/STALKER-Forsaken-Catsaken-New-version-and-Loadstring-245541',false) 
 end)
 if not game:IsLoaded() then repeat task.wait() until game:IsLoaded() end
