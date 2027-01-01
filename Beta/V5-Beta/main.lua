@@ -1,3 +1,16 @@
+([[
+     ______     ______     ______   ______     ______     __  __     ______     __   __    
+    /\  ___\   /\  __ \   /\__  _\ /\  ___\   /\  __ \   /\ \/ /    /\  ___\   /\ "-.\ \   
+    \ \ \____  \ \  __ \  \/_/\ \/ \ \___  \  \ \  __ \  \ \  _"-.  \ \  __\   \ \ \-.  \  
+     \ \_____\  \ \_\ \_\    \ \_\  \/\_____\  \ \_\ \_\  \ \_\ \_\  \ \_____\  \ \_\\"\_\ 
+      \/_____/   \/_/\/_/     \/_/   \/_____/   \/_/\/_/   \/_/\/_/   \/_____/   \/_/ \/_/ 
+
+this is not obfuscated. minification is NOT obfuscation, nor protection
+minification tool: https://jack.cab/tools/luau-minify
+discord: https://discord.gg/6eA2AYQWW5
+source code (no minify): https://ryzenhub.onrender.com
+]]):sub(1,1);
+
 task.spawn(function()
     if not getgenv().__oldCachedScript then
       getgenv().__V4cachedScript = game:HttpGet('https://scriptblox.com/raw/WEEK-2-Forsaken-Catsaken-V3-Keyless-for-latest-patch-227311',false) 
