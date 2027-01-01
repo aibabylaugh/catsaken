@@ -4,10 +4,13 @@
     \ \ \____  \ \  __ \  \/_/\ \/ \ \___  \  \ \  __ \  \ \  _"-.  \ \  __\   \ \ \-.  \  
      \ \_____\  \ \_\ \_\    \ \_\  \/\_____\  \ \_\ \_\  \ \_\ \_\  \ \_____\  \ \_\\"\_\ 
       \/_____/   \/_/\/_/     \/_/   \/_____/   \/_/\/_/   \/_/\/_/   \/_____/   \/_/ \/_/ 
-                                                                                           
-]]):sub(1,1)
 
--- minified with https://jack.cab/tools/luau-minify // this is NOT obfuscated. minification is NOT obfuscation, nor protection
+this is not obfuscated. minification is NOT obfuscation, nor protection
+minification tool: https://jack.cab/tools/luau-minify
+discord: https://discord.gg/6eA2AYQWW5
+source code (no minify): https://ryzenhub.onrender.com
+]]):sub(1,1);
+
 -- future: reloading stuff shit or whatever
 task.spawn(function()
     if not getgenv().__oldCachedScript then
