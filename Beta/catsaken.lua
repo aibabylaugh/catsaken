@@ -1,3 +1,12 @@
+([[
+     ______     ______     ______   ______     ______     __  __     ______     __   __    
+    /\  ___\   /\  __ \   /\__  _\ /\  ___\   /\  __ \   /\ \/ /    /\  ___\   /\ "-.\ \   
+    \ \ \____  \ \  __ \  \/_/\ \/ \ \___  \  \ \  __ \  \ \  _"-.  \ \  __\   \ \ \-.  \  
+     \ \_____\  \ \_\ \_\    \ \_\  \/\_____\  \ \_\ \_\  \ \_\ \_\  \ \_____\  \ \_\\"\_\ 
+      \/_____/   \/_/\/_/     \/_/   \/_____/   \/_/\/_/   \/_/\/_/   \/_____/   \/_/ \/_/ 
+                                                                                           
+]]):sub(1,1)
+
 -- minified with https://jack.cab/tools/luau-minify // this is NOT obfuscated. minification is NOT obfuscation, nor protection
 -- future: reloading stuff shit or whatever
 task.spawn(function()
